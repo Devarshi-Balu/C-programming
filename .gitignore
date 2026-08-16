@@ -1,0 +1,5 @@
+.vscode/
+.zed/
+
+# removing executables
+**/*.exe
